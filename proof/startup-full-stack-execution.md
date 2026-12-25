@@ -11,7 +11,7 @@ I continued developing substantial parts of the company-owned product through la
 ## Breadth with a product reason
 
 - **React and TypeScript:** conversational and table-based review flows, evidence previews, hydration, recovery, billing, progress, conflicts, and readiness.
-- **Python and FastAPI:** authentication, uploads, parsing, voice, sketches, AI workflows, billing, and third-party integration APIs.
+- **Python and FastAPI:** authentication, uploads, parsing, sketches, AI workflows, billing, and third-party integration APIs.
 - **PostgreSQL and S3:** durable workflow state, artifacts, provenance, revisions, migrations, cleanup, and recovery.
 - **Queues and workers:** SQS/Lambda and Redis/database-backed jobs for long-running work, retries, progress, leases, and restart recovery.
 - **AWS operations:** Docker, ECR, ECS/Fargate, ALB, RDS, S3/CloudFront, Route 53/ACM, ElastiCache, CloudWatch, SNS, IAM, CloudTrail, and GuardDuty.

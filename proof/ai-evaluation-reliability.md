@@ -15,7 +15,7 @@ I then built an independent synthetic lab to make the same engineering principle
 - Human accept, reject, question, and edit signals tied to durable review state.
 - Model, schema, response, latency, token, cache, progress, and error instrumentation.
 
-## Candidate-owned formal proof
+## Public formal proof
 
 The [Commerce Action Reliability Lab](https://github.com/VarshaThondalapally/commerce-action-reliability-lab) includes:
 
