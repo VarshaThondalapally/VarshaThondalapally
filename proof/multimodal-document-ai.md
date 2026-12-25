@@ -2,14 +2,14 @@
 
 ## The hiring case
 
-I have built AI workflows where the input was not one clean text prompt. Evidence arrived as photographs, image crops, multi-page PDFs, existing estimate packages, DOCX, text, Markdown, CSV, sketches, measurements, room notes, structured intake, and audio.
+I have built AI workflows where the input was not one clean text prompt. Evidence arrived as photographs, image crops, multi-page PDFs, existing estimate packages, DOCX, text, Markdown, CSV, sketches, measurements, room notes and structured intake.
 
 The core engineering problem was preserving identity and provenance while routing each modality through the appropriate extraction or reasoning path.
 
 ## Technical decisions I implemented
 
 - Rendered and processed multi-page documents while retaining source, filename, page, room, and upload identity.
-- Added image, crop, sketch, OCR-fallback, document-parser, and Whisper transcription paths instead of flattening every input into one prompt.
+- Added image, crop, sketch, OCR-fallback and document-parser paths instead of flattening every input into one prompt.
 - Routed lighter extraction and heavier document reasoning through different OpenAI and Gemini paths with structured outputs.
 - Bound extracted and generated proposals to the source evidence that produced them.
 - Isolated named sections, rooms, and shared tables and handled duplicate or conflicting extraction through review instead of silent overwrite.

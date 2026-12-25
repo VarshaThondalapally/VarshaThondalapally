@@ -10,7 +10,7 @@ At an early-stage company building insurance-restoration software, I was employe
 | --- | --- |
 | Applied AI and LLM systems | [Retrieval, model routing, structured outputs, guardrails, and human review](proof/applied-ai-llm-systems.md) |
 | Backend and workflow systems | [PostgreSQL state, queues, recovery, concurrency, billing, and integrations](proof/backend-workflow-systems.md) |
-| Multimodal and document AI | [PDF, image, sketch, audio, page, room, and source-aware processing](proof/multimodal-document-ai.md) |
+| Multimodal and document AI | [PDF, image, sketch, page, room, and source-aware processing](proof/multimodal-document-ai.md) |
 | AI evaluation and reliability | [Behavioral regression, deterministic graders, telemetry, and independent eval proof](proof/ai-evaluation-reliability.md) |
 | Startup full-stack execution | [Zero-to-one React/FastAPI delivery through AWS operation](proof/startup-full-stack-execution.md) |
 
@@ -22,7 +22,7 @@ At an early-stage company building insurance-restoration software, I was employe
 - Treated Stripe and third-party delivery as stateful, retryable workflows with entitlement, identity, reconciliation, and failure boundaries.
 - Containerized, deployed, and troubleshot the application across ECS/Fargate, ALB, RDS, S3/CloudFront, Route 53/ACM, ElastiCache, CloudWatch, IAM, CloudTrail, and GuardDuty.
 
-## Public, candidate-owned proof
+## Public projects
 
 ### [Settle](https://github.com/VarshaThondalapally/settle)
 

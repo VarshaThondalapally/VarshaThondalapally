@@ -10,7 +10,7 @@ At Roitech, I developed substantial parts of a company-owned vertical-AI workflo
 
 - Replaced simulated and overly broad retrieval with OpenAI embeddings, FAISS, four evidence views, cosine scoring, domain-aware reranking, thresholds, review-history signals, and exact catalog resolution.
 - Restricted model selection to admissible candidates and converted OpenAI and Gemini responses into JSON-schema and Pydantic-validated operations.
-- Routed OpenAI, Gemini Flash/Pro, vision-capable paths, embeddings, and Whisper by modality, context, response shape, latency, and cost constraints.
+- Routed OpenAI, Gemini Flash/Pro, vision-capable paths and embeddings by modality, context, response shape, latency, and cost constraints.
 - Added provider-specific timeout and transient-error handling, exponential backoff with jitter, batching, input deduplication, prompt and embedding caches, provider cached content, and fallback behavior.
 - Preserved source, page, room, and measurement lineage so reviewers could inspect why a proposal existed.
 - Kept external execution behind deterministic validation, current-state checks, entitlement, and revision-bound human approval.
